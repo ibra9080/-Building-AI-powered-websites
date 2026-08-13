@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="توضيح فني لطبق برياني">
+  <defs>
+    <radialGradient id="brPlate" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#241a14"/>
+      <stop offset="100%" stop-color="#120e0c"/>
+    </radialGradient>
+    <radialGradient id="brRice" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e8c56b"/>
+      <stop offset="70%" stop-color="#c8963f"/>
+      <stop offset="100%" stop-color="#8a5c22"/>
+    </radialGradient>
+  </defs>
+  <circle cx="120" cy="120" r="118" fill="url(#brPlate)"/>
+  <circle cx="120" cy="120" r="118" fill="none" stroke="#c8a25c" stroke-width="2" opacity="0.7"/>
+  <ellipse cx="120" cy="132" rx="92" ry="58" fill="url(#brRice)"/>
+  <g stroke="#f3e6d2" stroke-width="1.4" opacity="0.5" stroke-linecap="round">
+    <path d="M64 118l18 8M78 108l16 10M96 100l16 12M116 96l14 12M138 98l14 12M158 104l14 10M172 116l14 8"/>
+    <path d="M70 140l16 6M90 150l16 4M114 154l14 2M140 152l14-2M162 144l14-6"/>
+  </g>
+  <g fill="#7c1f1f">
+    <circle cx="98" cy="118" r="4"/>
+    <circle cx="140" cy="126" r="4"/>
+    <circle cx="118" cy="146" r="3.4"/>
+  </g>
+  <g fill="#4f7a3f" opacity="0.9">
+    <path d="M84 96c-4-8 2-16 10-18-2 8-4 14-10 18z"/>
+    <path d="M156 92c4-8-2-16-10-18 2 8 4 14 10 18z"/>
+  </g>
+  <g stroke="#f3e6d2" stroke-width="2" opacity="0.35" fill="none">
+    <path d="M100 70c-2-8 2-16 8-20" stroke-dasharray="1 5"/>
+    <path d="M140 68c2-8-2-16-8-20" stroke-dasharray="1 5"/>
+  </g>
+  <circle cx="120" cy="120" r="96" fill="none" stroke="#e8b25c" stroke-width="1.5" opacity="0.4"/>
+</svg>

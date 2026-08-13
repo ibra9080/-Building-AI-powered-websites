@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="presentation" aria-hidden="true">
+  <g fill="none" stroke="#c8a25c" stroke-width="1">
+    <path d="M60 14c14 0 22 10 22 22 0 10-6 16-14 20 8 4 14 10 14 20 0 12-8 22-22 22s-22-10-22-22c0-10 6-16 14-20-8-4-14-10-14-20 0-12 8-22 22-22z"/>
+    <circle cx="60" cy="60" r="6"/>
+    <path d="M60 4v10M60 106v10M4 60h10M106 60h10"/>
+    <path d="M22 22l7 7M91 22l-7 7M22 98l7-7M91 98l-7-7"/>
+  </g>
+</svg>

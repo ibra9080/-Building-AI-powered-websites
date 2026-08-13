@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="توضيح فني لطبق دجاج تندوري">
+  <defs>
+    <radialGradient id="tdPlate" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#241a14"/>
+      <stop offset="100%" stop-color="#120e0c"/>
+    </radialGradient>
+    <linearGradient id="tdMeat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e08b2e"/>
+      <stop offset="100%" stop-color="#a5401f"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="118" fill="url(#tdPlate)"/>
+  <circle cx="120" cy="120" r="118" fill="none" stroke="#c8a25c" stroke-width="2" opacity="0.7"/>
+  <g>
+    <ellipse cx="92" cy="108" rx="46" ry="30" fill="url(#tdMeat)" transform="rotate(-18 92 108)"/>
+    <ellipse cx="150" cy="140" rx="40" ry="26" fill="url(#tdMeat)" transform="rotate(14 150 140)"/>
+    <g stroke="#3a1a10" stroke-width="3" stroke-linecap="round" opacity="0.55">
+      <path d="M64 96l14 26M78 90l14 30M92 86l14 32M106 88l12 30"/>
+      <path d="M124 122l12 28M138 118l12 30M152 116l12 28M166 122l10 26"/>
+    </g>
+  </g>
+  <g stroke="#e8d9b8" stroke-width="2" fill="none" opacity="0.6">
+    <path d="M78 172c14 6 30 8 44 4"/>
+    <path d="M170 88c8 8 12 18 10 28" stroke-dasharray="2 6"/>
+  </g>
+  <circle cx="176" cy="168" r="10" fill="#e8b25c" opacity="0.9"/>
+  <circle cx="120" cy="120" r="96" fill="none" stroke="#e8b25c" stroke-width="1.5" opacity="0.4"/>
+</svg>

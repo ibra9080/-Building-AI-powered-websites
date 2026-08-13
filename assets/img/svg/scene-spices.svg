@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="توضيح فني للتوابل الهندية">
+  <rect width="240" height="240" fill="#120e0c"/>
+  <g>
+    <ellipse cx="70" cy="150" rx="42" ry="24" fill="#e08b2e"/>
+    <ellipse cx="140" cy="160" rx="46" ry="26" fill="#7c1f1f"/>
+    <ellipse cx="180" cy="110" rx="34" ry="20" fill="#c8963f"/>
+    <ellipse cx="90" cy="96" rx="30" ry="18" fill="#4f7a3f"/>
+  </g>
+  <g fill="#f3e6d2" opacity="0.15">
+    <circle cx="60" cy="140" r="2"/><circle cx="80" cy="156" r="2"/><circle cx="72" cy="164" r="2"/>
+    <circle cx="132" cy="150" r="2"/><circle cx="150" cy="168" r="2"/><circle cx="146" cy="152" r="2"/>
+    <circle cx="172" cy="102" r="2"/><circle cx="188" cy="116" r="2"/>
+    <circle cx="84" cy="88" r="2"/><circle cx="98" cy="102" r="2"/>
+  </g>
+  <circle cx="120" cy="120" r="118" fill="none" stroke="#c8a25c" stroke-width="2" opacity="0.5"/>
+</svg>

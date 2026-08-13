@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="توضيح فني لطبق دجاج بالزبدة">
+  <defs>
+    <radialGradient id="bcCurry" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#e8763a"/>
+      <stop offset="55%" stop-color="#c1461f"/>
+      <stop offset="100%" stop-color="#7c1f1f"/>
+    </radialGradient>
+    <radialGradient id="bcPlate" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#241a14"/>
+      <stop offset="100%" stop-color="#120e0c"/>
+    </radialGradient>
+  </defs>
+  <circle cx="120" cy="120" r="118" fill="url(#bcPlate)"/>
+  <circle cx="120" cy="120" r="118" fill="none" stroke="#c8a25c" stroke-width="2" opacity="0.7"/>
+  <circle cx="120" cy="120" r="96" fill="url(#bcCurry)"/>
+  <path d="M55 100c20-14 45-18 65-8s34 30 30 48-30 22-55 16-48-24-52-42c-2-8 4-10 12-14z" fill="#f3e6d2" opacity="0.16"/>
+  <path d="M70 88c26-4 60 4 78 30" fill="none" stroke="#f3e6d2" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M64 118c22 6 58 10 92-4" fill="none" stroke="#f3e6d2" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+  <g fill="#4f7a3f">
+    <circle cx="96" cy="150" r="3.4"/>
+    <circle cx="112" cy="158" r="3"/>
+    <circle cx="130" cy="152" r="3.2"/>
+    <circle cx="146" cy="140" r="2.6"/>
+    <circle cx="86" cy="132" r="2.6"/>
+  </g>
+  <circle cx="120" cy="120" r="96" fill="none" stroke="#e8b25c" stroke-width="1.5" opacity="0.5"/>
+</svg>

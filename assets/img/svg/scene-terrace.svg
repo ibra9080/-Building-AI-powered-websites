@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="توضيح فني لتراس المطعم مساءً">
+  <defs>
+    <linearGradient id="teSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#241a14"/>
+      <stop offset="100%" stop-color="#0d0a08"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#teSky)"/>
+  <g fill="#e8b25c">
+    <circle cx="40" cy="40" r="1.6"/><circle cx="80" cy="26" r="1.2"/><circle cx="130" cy="46" r="1.4"/>
+    <circle cx="170" cy="30" r="1.6"/><circle cx="205" cy="52" r="1.2"/><circle cx="60" cy="60" r="1"/>
+  </g>
+  <path d="M0 210c40-20 60-16 90-4s70 8 90-6 40-10 60 0v40H0z" fill="#1b1512"/>
+  <g stroke="#e8b25c" stroke-width="1.4" opacity="0.7" fill="none">
+    <path d="M30 210V70M90 210V90M150 210V70M210 210V90"/>
+    <path d="M20 70h20M80 90h20M140 70h20M200 90h20"/>
+  </g>
+  <g fill="#4f7a3f" opacity="0.85">
+    <circle cx="40" cy="60" r="10"/><circle cx="100" cy="80" r="10"/>
+    <circle cx="160" cy="60" r="10"/><circle cx="220" cy="80" r="10"/>
+  </g>
+</svg>

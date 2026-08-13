@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="شعار شهرامان">
+  <circle cx="32" cy="32" r="31" fill="none" stroke="#c8a25c" stroke-width="1.2" opacity="0.55"/>
+  <path d="M32 12c7 8 12 15 12 22a12 12 0 1 1-24 0c0-7 5-14 12-22z" fill="#e08b2e"/>
+  <path d="M32 22c4 5 7 9 7 13a7 7 0 1 1-14 0c0-4 3-8 7-13z" fill="#7c1f1f"/>
+  <path d="M32 46c-6 0-10-2.6-10-2.6s3 6.6 10 6.6 10-6.6 10-6.6-4 2.6-10 2.6z" fill="#c8a25c"/>
+</svg>
